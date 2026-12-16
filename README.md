@@ -162,9 +162,15 @@ Hecha por Luis Ángel Martínez Ramírez, de [EntelequIA](https://entelequia.app
 
 Los datos y las herramientas de terceros, con sus licencias, están en [`CREDITOS.md`](CREDITOS.md).
 
-Este repositorio todavía no tiene una licencia de uso: el código se publica para que pueda leerse y probarse. Si
-quieres reutilizarlo, escríbeme. El nombre y el logotipo de EntelequIA y el sistema de diseño Tierra 27 (`www/t27/`)
-son de EntelequIA.
+El código se publica con la licencia MIT ([`LICENSE`](LICENSE)): puedes usarlo, copiarlo y modificarlo, también con
+fines comerciales, si conservas el aviso de autoría.
+
+La licencia no cubre dos cosas:
+
+- El nombre y el logotipo de EntelequIA y el sistema de diseño Tierra 27 (`www/t27/`). Son de EntelequIA y vienen
+  incluidos para que la app pueda probarse tal como es. Para publicar tu propia versión, cambia la marca y el
+  diseño.
+- Los límites de `datos/limites/`. Son de sus fuentes y conservan sus licencias, que están en `CREDITOS.md`.
 
 ## In English
 
@@ -181,3 +187,6 @@ changes, spatial de-duplication of reports about the same problem (`sf`, `igraph
 It is a working prototype, tested end to end with simulated reports; it has not had a real-world pilot yet. The
 documentation is in Spanish. To try it locally without WhatsApp, follow the three commands under "Pruébala en tu
 máquina".
+
+The code is released under the MIT license. The EntelequIA name and logo and the Tierra 27 design system
+(`www/t27/`) are not covered by it, and the boundary files keep the licenses of their sources (see `CREDITOS.md`).

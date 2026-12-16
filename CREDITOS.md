@@ -57,9 +57,9 @@ publicar, `rsconnect`. Cada uno tiene su propia licencia.
 ## Diseño y dibujos
 
 - `www/t27/` es el sistema de diseño Tierra 27, de EntelequIA: la hoja de estilos, el fondo de curvas de nivel
-  (un relieve inventado que se genera por código; no es un mapa de ningún lugar) y el logotipo. Son de EntelequIA.
+  (un relieve inventado que se genera por código; no es un mapa de ningún lugar) y el logotipo. Son de EntelequIA y la licencia MIT del código no los cubre.
 - `www/muestra/` son dibujos hechos para este proyecto. Ilustran los reportes simulados; no son fotos de lugares
-  reales.
+  reales. Se publican con la misma licencia que el código.
 
 ## Servicios
 
