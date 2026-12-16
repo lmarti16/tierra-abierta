@@ -1,0 +1,22 @@
+# Lo privado de cada instalación: llaves, direcciones y cuentas. Nunca se sube.
+interno/
+local.env
+llaves.env
+*.listo.gs
+URL_*.txt
+
+# Lo que deja la publicación en Posit Connect Cloud (cuenta y dirección de la app)
+rsconnect/
+
+# Atajos de una máquina en particular
+*.bat
+
+# Respaldos y restos de R y de Node
+*.BAK*
+*.bak
+*.zip
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+node_modules/

@@ -1,0 +1,22 @@
+# Segundo candado (el primero es la lista de deploy.R): esto nunca viaja en un deploy.
+interno/
+servicio/
+tests/
+rsconnect/
+docs/
+.git/
+.gitignore
+.gitattributes
+deploy.R
+arranca_local.R
+datos/prepara_limites.R
+README.md
+CREDITOS.md
+LICENSE
+*.bat
+*.env
+*.BAK*
+*.bak
+.Rhistory
+.RData
+.Rproj.user/
